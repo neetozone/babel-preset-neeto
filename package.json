@@ -1,5 +1,5 @@
 {
-  "name": "@bigbinary/babel-preset-neeto",
+  "name": "@neetohq/babel-preset-neeto",
   "version": "1.2.0",
   "description": "A babel preset to transform short code to boilerplate at compile time",
   "main": "index.js",
@@ -34,8 +34,11 @@
   ],
   "author": "Amaljith K",
   "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
-    "@bigbinary/neeto-cist": "^1.0.4",
+    "@neetohq/neeto-cist": "npm:@bigbinary/neeto-cist@^1.0.4",
     "ramda": "^0.29.0"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-const { matches } = require("@bigbinary/neeto-cist");
+const { matches } = require("@neetohq/neeto-cist");
 const { last } = require("ramda");
 
 const { PICK_GENERIC_PATTERN, PICK_STRICT_PATTERN } = require("./constants");
