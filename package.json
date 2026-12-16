@@ -1,6 +1,6 @@
 {
   "name": "@neetohq/babel-preset-neeto",
-  "version": "1.2.0",
+  "version": "9.0.0",
   "description": "A babel preset to transform short code to boilerplate at compile time",
   "main": "index.js",
   "files": [
