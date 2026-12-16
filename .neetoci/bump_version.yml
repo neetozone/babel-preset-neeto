@@ -8,6 +8,6 @@ triggers:
 
 commands:
   - checkout
-  - neetoci-version node 22.13
+  - neetoci-version node 26.15.0
   - neetoci-version ruby 3.3.5
   - bash ./.scripts/bump_version.sh

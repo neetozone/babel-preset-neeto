@@ -23,7 +23,7 @@ paths:
 global_job_config:
   setup:
     - checkout
-    - neetoci-version node 22.13
+    - neetoci-version node 26.15.0
     - cache restore
     - yarn install
     - cache store
