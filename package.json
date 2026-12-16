@@ -35,7 +35,7 @@
   "author": "Amaljith K",
   "license": "ISC",
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "dependencies": {
     "@neetohq/neeto-cist": "npm:@bigbinary/neeto-cist@^1.0.4",
