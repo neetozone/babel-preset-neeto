@@ -22,9 +22,9 @@ bump_package() {
   handle_error "yarn install"
   yarn config set version-tag-prefix "v"
   yarn version --"$VERSION_LABEL" --no-git-tag-version
-  echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >~/.npmrc
-  yarn publish --non-interactive
-  handle_error "yarn publish"
+  echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}" >~/.npmrc
+  npx -y npm@11 stage publish --access restricted
+  handle_error "npm stage publish"
 }
 
 raise_pr() {
