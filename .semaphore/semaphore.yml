@@ -14,7 +14,7 @@ global_job_config:
   prologue:
     commands:
       - checkout
-      - sem-version node 22.13
+      - sem-version node 26.15.0
       - yarn install
   env_vars:
     - name: ENV
