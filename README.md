@@ -6,14 +6,14 @@ A babel transformer to minimize boilerplate code in neeto products.
 
 babel-preset-neeto is designed in an assumption that it will be run before all
 other presets or plugins. To make that possible, you need to add
-`@bigbinary/neeto` towards the end of your `presets` array in `babel.config.js`
-as shown below. Babel presets will run in last-to-first order.
+`@neetohq/neeto` towards the end of your `presets` array in `babel.config.js` as
+shown below. Babel presets will run in last-to-first order.
 
 ```js
 module.exports = {
   presets: [
     // ...all other presets
-    "@bigbinary/neeto",
+    "@neetohq/neeto",
   ];
 }
 ```
@@ -24,8 +24,8 @@ interfere with babel-preset-neeto, add plugins directly to the top of the
 `plugins` array as shown below. Babel plugins are run in first-to-last order.
 
 ```js
-const zustandPickPlugin = require("@bigbinary/babel-preset-neeto/src/plugins/zustand-pick");
-const anyOtherPluginFromNeeto = require("@bigbinary/babel-preset-neeto/src/plugins/other-plugin-name");
+const zustandPickPlugin = require("@neetohq/babel-preset-neeto/src/plugins/zustand-pick");
+const anyOtherPluginFromNeeto = require("@neetohq/babel-preset-neeto/src/plugins/other-plugin-name");
 
 module.exports = {
   plugins: [

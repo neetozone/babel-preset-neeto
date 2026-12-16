@@ -1,4 +1,4 @@
-const { matches } = require("@bigbinary/neeto-cist");
+const { matches } = require("@neetohq/neeto-cist");
 const { any } = require("ramda");
 
 const getImportAST = (source, importName) => ({
