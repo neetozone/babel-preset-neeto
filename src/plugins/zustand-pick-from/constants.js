@@ -35,10 +35,7 @@ const PICK_FROM_GENERIC_PATTERN = {
         type: "Identifier",
         name: test(/^use[a-zA-Z0-9]*Store$/),
       },
-      property: {
-        type: "Identifier",
-        name: "pickFrom",
-      },
+      property: { type: "Identifier", name: "pickFrom" },
     },
   },
 };
