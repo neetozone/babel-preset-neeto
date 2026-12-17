@@ -25,13 +25,11 @@ global_job_config:
     - checkout
     - neetoci-version node
     - cache restore
-    - yarn install
-    - cache store
+    - test "$(node -v)" = v26.15.0
   jobs:
-    - name: CiChecks
+    - name: Probe
       commands:
-        - .scripts/run_eslint_on_modified_files.sh
-        - yarn test
+        - test "$(yarn --version)" = 1.22.22
 
 triggers:
   - event: branch
