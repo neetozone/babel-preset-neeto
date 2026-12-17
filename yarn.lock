@@ -1371,10 +1371,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@neetohq/eslint-plugin-neeto@10.0.0":
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/@neetohq/eslint-plugin-neeto/-/eslint-plugin-neeto-10.0.0.tgz#c032c0e23fea139b3f594a003a3e2e92370187e1"
-  integrity sha512-EUhy/ur/gU48+zYFn5Vt28GtIyhA+8ygzPnYi92j4EeZt4fF/2Vp0LBW1XqM0pWxQEVIXIVdi97pM2CRmHGydg==
+"@neetohq/eslint-plugin-neeto@10.0.1":
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/@neetohq/eslint-plugin-neeto/-/eslint-plugin-neeto-10.0.1.tgz#3f50f7f44e4777ab39f98b249d99f216f0ab2ec1"
+  integrity sha512-7ROQ7gCW8MqJju0NdmN8QVLRfSYf4ACNAtD9BxCSIMwkC0nt/2MK1qUdMTPX4gAq3H9/B5p+NsuoFo2ljqff/w==
 
 "@neetohq/neeto-cist@10.0.0":
   version "10.0.0"
