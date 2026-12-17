@@ -13,7 +13,7 @@ paths:
   - yarn.lock
   - .node-version
   - .nvmrc
-  - .eslintignore
+  - "*.mjs"
   - .eslintrc.js
   - .prettierignore
   - .prettierrc.js
@@ -23,13 +23,15 @@ paths:
 global_job_config:
   setup:
     - checkout
-    - neetoci-version node 26.15.0
     - cache restore
-    - test -n "$NEETOHQ_NPM_READ_TOKEN"
+    - neetoci-version node
+    - yarn install
+    - cache store
   jobs:
-    - name: Probe
+    - name: CiChecks
       commands:
-        - node -v
+        - .scripts/run_eslint_on_modified_files.sh
+        - yarn test
 
 triggers:
   - event: branch
