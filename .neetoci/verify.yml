@@ -28,9 +28,15 @@ global_job_config:
     - yarn install
     - cache store
   jobs:
-    - name: CiChecks
+    - name: InstallOnly
+      commands:
+        - node -v
+        - yarn -v
+    - name: LintOnly
       commands:
         - .scripts/run_eslint_on_modified_files.sh
+    - name: TestOnly
+      commands:
         - yarn test
 
 triggers:
