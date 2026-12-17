@@ -23,13 +23,15 @@ paths:
 global_job_config:
   setup:
     - checkout
-    - neetoci-version node
     - cache restore
-    - node -v | grep -q "^v22.13"
+    - neetoci-version node
+    - yarn install
+    - cache store
   jobs:
-    - name: Probe
+    - name: CiChecks
       commands:
-        - true
+        - .scripts/run_eslint_on_modified_files.sh
+        - yarn test
 
 triggers:
   - event: branch
