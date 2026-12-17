@@ -13,7 +13,7 @@ paths:
   - yarn.lock
   - .node-version
   - .nvmrc
-  - .eslintignore
+  - "*.mjs"
   - .eslintrc.js
   - .prettierignore
   - .prettierrc.js
@@ -23,7 +23,7 @@ paths:
 global_job_config:
   setup:
     - checkout
-    - neetoci-version node 26.15.0
+    - neetoci-version node
     - cache restore
     - yarn install
     - cache store
