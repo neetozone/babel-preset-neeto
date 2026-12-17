@@ -1,1 +1,3 @@
-module.exports = require("@bigbinary/neeto-commons-frontend/configs/babel.js");
+module.exports = {
+  presets: [["@babel/preset-env", { targets: { node: "current" } }]],
+};

@@ -34,10 +34,7 @@ const PICK_GENERIC_PATTERN = {
         type: "Identifier",
         name: test(/^use[a-zA-Z0-9]*Store$/),
       },
-      property: {
-        type: "Identifier",
-        name: "pick",
-      },
+      property: { type: "Identifier", name: "pick" },
     },
   },
 };
@@ -70,7 +67,4 @@ const PICK_STRICT_PATTERN = {
   ]),
 };
 
-module.exports = {
-  PICK_GENERIC_PATTERN,
-  PICK_STRICT_PATTERN,
-};
+module.exports = { PICK_GENERIC_PATTERN, PICK_STRICT_PATTERN };
