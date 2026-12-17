@@ -25,7 +25,7 @@ global_job_config:
     - checkout
     - neetoci-version node 26.15.0
     - cache restore
-    - yarn install || true
+    - yarn install --ignore-scripts
     - cache store
   jobs:
     - name: InstallOnly
