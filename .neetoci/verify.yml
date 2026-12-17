@@ -25,13 +25,13 @@ global_job_config:
     - checkout
     - neetoci-version node 26.15.0
     - cache restore
-    - yarn install --ignore-scripts || true
+    - yarn install
+    - cache store
   jobs:
-    - name: Probe
+    - name: CiChecks
       commands:
-        - test -d node_modules/@neetohq/neeto-commons-frontend
-        - test -d node_modules/eslint
-        - yarn -s test
+        - .scripts/run_eslint_on_modified_files.sh
+        - yarn test
 
 triggers:
   - event: branch
