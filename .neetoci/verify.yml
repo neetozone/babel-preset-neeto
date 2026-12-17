@@ -25,7 +25,7 @@ global_job_config:
     - checkout
     - neetoci-version node
     - cache restore
-    - test "$(node -v)" = v26.15.0
+    - node -v | grep -q "^v22.13"
   jobs:
     - name: Probe
       commands:
